@@ -36,4 +36,4 @@ Chipo Django 3, a chiptune musicdisk for the Acorn Archimedes (ARM2/ARM250, 2 MB
 
 ## See also
 
-- README.md; `D:\archie\mine\archie-verse` (framework, full history); `D:\archie\mine\arc-django`, `D:\archie\mine\arc-django-2` (parts 1 and 2); `D:\bitshifters\push`.
+- README.md; `D:\archie\mine\archie-verse` (framework, full history); `D:\bitshifters\arc-django`, `D:\bitshifters\arc-django-2` (parts 1 and 2); `D:\bitshifters\push`.
