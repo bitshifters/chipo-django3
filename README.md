@@ -57,7 +57,7 @@ The assembler (vasm), linker (vlink), LZ4, make (`snmake.exe`) and dos2unix are 
 | `make` or `make.bat` | Release build: the `!dj3` app folder with the LZ4-compressed `!RunImage`, plus the Spark archive `build\bs-django03,ddc`. |
 | `make.bat uncompressed` | `!dj3` with an uncompressed `!RunImage`. |
 | `make.bat debug` | Uncompressed, assembled with `_DEBUG=1`. |
-| `make.bat deploy` | Copies `!dj3` to `..\arculator\hostfs`. Use `make.bat deploy HOSTFS=path` to copy somewhere else. |
+| `make.bat deploy` | Copies `!dj3` to `..\arculator\hostfs\Builds`. Use `make.bat deploy HOSTFS=path` to copy somewhere else. |
 | `make.bat clean` | Removes `build` and `!dj3`. |
 
 The release build reproduces the released `!dj3` byte for byte. SHA-256 of the released files:

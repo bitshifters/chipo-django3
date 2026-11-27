@@ -23,7 +23,7 @@ MAKE_SPARK=./bin/make_spark.py
 
 FOLDER=!dj3
 ARCHIVE=build/bs-django03,ddc
-HOSTFS?=..\arculator\hostfs
+HOSTFS?=..\arculator\hostfs\Builds
 
 ##########################################################################
 # RELEASE BUILD (default)
