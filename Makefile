@@ -1,0 +1,15 @@
+# Wrapper so that `make` works from PowerShell / Windows Terminal.
+# GNU make runs recipes with cmd.exe here (no sh on PATH).
+# The real build is Makefile.mk, run by bin\snmake.exe via make.bat.
+.PHONY: all release uncompressed debug deploy clean help
+all: release
+
+release uncompressed debug deploy clean:
+	cmd /c .\make.bat $@
+
+help:
+	@echo make              - release build: !dj3 (compressed) and build\bs-django03,ddc
+	@echo make uncompressed - !dj3 with an uncompressed !RunImage
+	@echo make debug        - uncompressed, assembled with _DEBUG=1
+	@echo make deploy       - copy !dj3 to ..\arculator\hostfs (make.bat deploy HOSTFS=path to override)
+	@echo make clean        - remove build and !dj3

@@ -1,0 +1,4 @@
+build/
+\!dj3/
+*.pyc
+__pycache__/
